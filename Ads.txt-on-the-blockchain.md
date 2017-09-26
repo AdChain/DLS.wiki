@@ -102,13 +102,11 @@ Rough Action Plan (to be developed further in the next week):
 
 Identify team members involved and roles/responsibilities (to be developed further in the next week):
 
-Mota - Architecture
-Praneet - Architecture/Sales Engineer/Strategy
-Edwin - DB/Tracking/Architecture
-Jon - Strategy/Sales/Adoption/BD
-Keanu - Sales/Adoption/BD
-Will - Strategy/Sales/Adoption/BD/Technical advisement
-Patrick - Strategy/Sales/Adoption/BD/Technical advisement
-Raleigh - Strategy
-Alana - Strategy/Technical advisement
-
+- Mota - Engineering
+- Praneet - Engineering/Sales Engineer/Strategy
+- Edwin - DB/Tracking/Engineering
+- Jon - Strategy/Sales/Adoption/BD
+- Keanu - Sales/Adoption/BD
+- Will - Strategy/Sales/Adoption/BD/Technical advisement
+- Patrick - Strategy/Sales/Adoption/BD/Technical advisement
+- Alana - Strategy/Technical advisement
