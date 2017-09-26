@@ -96,6 +96,12 @@ Rough Action Plan (to be developed further in the next week):
 
 ---
 
+## Domain verification
+
+![](https://github.com/AdChain/DLS/blob/master/docs/assets/dls_domain_verification_diagram.png?raw=true)
+
+---
+
 ## TEAM
 
 ---
