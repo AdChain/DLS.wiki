@@ -118,9 +118,3 @@ Identify team members involved and roles/responsibilities (to be developed furth
 - Alana - Strategy/Technical advisement
 
 ---
-
-## RESOURCES
-
---- 
-
-<img width="575" alt="screen shot 2017-09-26 at 10 35 19 am" src="https://user-images.githubusercontent.com/17755587/30874852-6b2b7382-a2a6-11e7-97a2-bc3ff89f7fa4.png">
