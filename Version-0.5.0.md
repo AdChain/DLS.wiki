@@ -1,5 +1,3 @@
-**v0.5.0**
-
 **Release Date:** Wednesday, December 6th, 2017
 
 * Publisher on-boarding step-by-step walkthrough
