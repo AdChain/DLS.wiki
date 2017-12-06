@@ -1,3 +1,5 @@
+[adstxt.plus](https://adstxt.plus)
+
 **Release Date:** Wednesday, December 6th, 2017
 
 * Publisher on-boarding step-by-step walkthrough
