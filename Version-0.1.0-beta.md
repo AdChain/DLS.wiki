@@ -2,5 +2,9 @@
 
 * Publisher on-boarding step-by-step walkthrough
 * Publisher's ability to manage sellers
-* Seller fields include: 
 * Buyer's ability to verify a publisher's seller
+
+Seller fields include: 
+* Select Seller Domain to Add
+* Publisher’s Account ID
+* Relationship Type
